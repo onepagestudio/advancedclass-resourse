@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F5F1E9">
+<title>RVEA 穿戴甲進階班｜課後資源</title>
+<style>
+  :root{
+    --bg:#F5F1E9; --ink:#3E3028; --sub:#74665C; --line:#DCD2C3; --soft:#ECE5D8;
+    --must:#9A3A22; --mustbg:#F4DDD2;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei","Heiti TC",sans-serif;
+    font-size:17px; line-height:1.75; font-weight:400;
+    overflow-wrap:anywhere;
+  }
+  .wrap{max-width:640px; margin:0 auto; padding:0 20px}
+  a{color:var(--ink)}
+  :focus-visible{outline:2px solid var(--ink); outline-offset:3px; border-radius:3px}
+
+  /* 頁首 */
+  .top{padding-top:32px; padding-bottom:18px}
+  .brand{margin:0; font-size:15px; font-weight:600; letter-spacing:.35em}
+  h1{margin:4px 0 6px; font-size:24px; line-height:1.4; font-weight:600}
+  .lead{margin:0; color:var(--sub); font-size:16px}
+
+  /* 頁內導覽 */
+  .toc{position:sticky; top:0; z-index:5; background:var(--bg); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .toc ul{display:flex; justify-content:space-between; max-width:640px; margin:0 auto; padding:0 10px; list-style:none}
+  .toc a{display:block; min-height:44px; padding:10px 4px; font-size:15px; color:var(--sub); text-decoration:none; white-space:nowrap}
+  .toc a:hover{color:var(--ink); text-decoration:underline; text-underline-offset:4px}
+
+  /* 區段 */
+  section{padding:26px 0 28px; border-bottom:1px solid var(--line); scroll-margin-top:52px}
+  section:last-of-type{border-bottom:0}
+  h2{margin:0 0 14px; font-size:20px; line-height:1.4; font-weight:600}
+  h2{display:flex; align-items:center; flex-wrap:wrap; gap:6px 10px}
+  .no{
+    display:inline-flex; align-items:center; justify-content:center; flex:none;
+    width:32px; height:32px; border-radius:50%; background:var(--ink); color:var(--bg);
+    font-size:17px; font-weight:600; line-height:1;
+  }
+  .step-label{display:block; width:100%; margin:0 0 2px; font-size:14px; color:var(--sub); letter-spacing:.05em}
+
+  /* 標籤：必做／上課前看／當天／課後 */
+  .tag{display:inline-block; padding:2px 9px; border-radius:4px; font-size:15px; font-weight:600; line-height:1.6; white-space:nowrap; vertical-align:middle}
+  .tag.must{background:var(--must); color:#fff}
+  .tag.read{border:1px solid var(--ink); color:var(--ink)}
+  .tag.ref{border:1px solid var(--line); color:var(--sub); font-weight:500}
+
+  /* 閱讀順序 */
+  .guide{margin:18px 0 0; padding:16px 16px 6px; background:var(--soft); border-left:4px solid var(--must); border-radius:0 6px 6px 0}
+  .guide .title{margin:0 0 6px; font-weight:600; font-size:18px}
+  .guide p{font-size:16px}
+  .guide ol{margin:6px 0 10px; padding:0; list-style:none}
+  .guide li a{display:flex; align-items:center; gap:10px; min-height:44px; padding:4px 0; text-decoration:none; border-top:1px solid var(--line)}
+  .guide li:first-child a{border-top:0}
+  .guide li .no{width:26px; height:26px; font-size:15px}
+  .guide li .t{flex:1; font-weight:500}
+  .guide .warn{color:var(--must); font-weight:700}
+
+  /* 必做事項 */
+  .mustlist{margin:0 0 6px; padding:0; list-style:none; counter-reset:m}
+  .mustlist > li{position:relative; padding:12px 12px 12px 48px; margin:0 0 8px; background:var(--mustbg); border-left:4px solid var(--must); border-radius:0 6px 6px 0; counter-increment:m}
+  .mustlist > li::before{content:counter(m); position:absolute; left:14px; top:12px; width:24px; height:24px; border-radius:50%; background:var(--must); color:#fff; font-size:14px; font-weight:600; text-align:center; line-height:24px}
+  .mustlist strong{display:block; font-weight:700; font-size:18px}
+  .mustlist span{color:var(--ink); font-size:16px}
+  .mustline{font-weight:600; padding:10px 12px; margin:4px 0 10px; background:var(--mustbg); border-left:4px solid var(--must); border-radius:0 6px 6px 0}
+
+  /* 這堂課的收穫 */
+  .gain{margin:4px 0 12px; padding:2px 0 2px 14px; border-left:3px solid var(--ink); font-size:17px}
+  .gain b{display:block; font-size:15px; color:var(--sub); font-weight:600}
+  /* 課後資源預告 */
+  .teaser{margin:0 0 6px; padding:16px; border:1px solid var(--ink); border-radius:6px; text-align:center}
+  .teaser p.t{color:var(--ink); margin:0 0 4px; font-weight:700; font-size:18px}
+  .teaser p{margin:0; color:var(--sub); font-size:16px}
+  /* 課前表單 */
+  .mustlist > li.form{padding-bottom:16px}
+  .mustlist .formbtn{display:flex; align-items:center; justify-content:center; min-height:54px; margin:12px 0 8px; background:var(--must); color:#fff; border-radius:6px; font-size:18px; font-weight:700; text-decoration:none}
+  .mustlist .formbtn:hover{opacity:.9}
+  .mustlist .notify{display:block; color:var(--must); font-weight:700; font-size:16px}
+  .mustlist .linebtn{display:inline-flex; align-items:center; min-height:44px; margin-top:4px; color:var(--must); font-weight:600; text-underline-offset:4px}
+  h3.sub{margin-top:26px; padding-top:18px; border-top:1px solid var(--line)}
+  h4{margin:18px 0 6px; font-size:16px; font-weight:700}
+  /* 作業照片 */
+  .shots{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:8px 0 6px}
+  .shots.three{grid-template-columns:repeat(3,1fr); gap:8px}
+  .shots figure{margin:0}
+  .shots img{display:block; width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px; background:var(--soft)}
+  .shots.three img{aspect-ratio:auto}
+  .shots figcaption{margin-top:4px; font-size:15px; line-height:1.5; font-weight:600}
+  .shots figcaption span{display:block; font-weight:400; color:var(--sub); font-size:14px}
+  .shots.three figcaption{text-align:center}
+  .shots figcaption span.em{color:var(--must); font-weight:700}
+  details.hwbox{margin:10px 0 0; border:1px solid var(--ink); border-radius:6px; padding:0 14px}
+  details.hwbox summary{color:var(--ink); font-size:17px}
+  details.hwbox[open]{padding-bottom:4px}
+  details.hwbox h4:first-child{margin-top:4px}
+  ol.hwlist{margin:0 0 6px; padding-left:1.4em}
+  ol.hwlist li{margin:4px 0}
+  .em{color:var(--must); font-weight:700}
+  /* 下一步 */
+  .next{display:flex; justify-content:flex-end; margin:18px 0 0}
+  .next a{display:inline-flex; align-items:center; min-height:44px; padding:6px 0; font-size:16px; font-weight:500; text-underline-offset:4px}
+  h3{margin:22px 0 6px; font-size:17px; font-weight:600}
+  h3:first-child{margin-top:4px}
+  p{margin:0 0 10px}
+  .note{color:var(--sub); font-size:16px}
+  ul.plain{margin:0 0 10px; padding-left:1.2em}
+  ul.plain li{margin:2px 0}
+  .status{margin:6px 0 10px; padding:10px 14px; background:var(--soft); border-radius:6px; color:var(--sub); font-size:16px}
+
+  /* 基本資訊 */
+  dl.info{margin:0 0 14px; display:grid; grid-template-columns:5.2em 1fr}
+  dl.info dt, dl.info dd{margin:0; padding:9px 0; border-top:1px solid var(--line)}
+  dl.info dt{color:var(--sub); font-size:16px; padding-top:10px}
+  dl.info dt:first-of-type, dl.info dt:first-of-type + dd{border-top:0}
+  .pending{color:var(--sub)}
+
+  /* 按鈕 */
+  .actions{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:16px 0 0}
+  .actions.single{grid-template-columns:1fr}
+  .btn{
+    display:flex; align-items:center; justify-content:center; text-align:center;
+    min-height:48px; padding:8px 14px; border:1px solid var(--ink); border-radius:6px;
+    color:var(--ink); background:transparent; text-decoration:none; font-size:16px; font-weight:500; line-height:1.4;
+  }
+  .btn.primary{background:var(--ink); color:var(--bg)}
+  .btn:hover{opacity:.88}
+  .textlink{display:inline-block; padding:4px 0; text-underline-offset:4px}
+
+  /* 步驟 */
+  ol.steps{margin:0; padding:0; list-style:none; counter-reset:s}
+  ol.steps > li{position:relative; padding:0 0 14px 2em; counter-increment:s}
+  ol.steps > li::before{content:counter(s); position:absolute; left:0; top:0; color:var(--sub); font-weight:600}
+  ol.steps strong{display:block; font-weight:600}
+  ol.steps span{color:var(--sub); font-size:16px}
+
+  /* 勾選清單 */
+  .check{margin:8px 0 0; padding:14px 0 0; border-top:1px solid var(--line)}
+  .check h3{margin-top:0}
+  .check ul{margin:0; padding:0; list-style:none}
+  .check label{display:flex; align-items:center; gap:12px; min-height:44px; cursor:pointer}
+  .check input{width:22px; height:22px; margin:0; flex:none; accent-color:var(--ink)}
+  .check .note{margin:6px 0 0}
+
+  /* Day 切換 */
+  .tabs{display:grid; grid-template-columns:1fr 1fr; border:1px solid var(--ink); border-radius:6px; overflow:hidden; margin:0 0 6px}
+  .tabs button{
+    min-height:48px; border:0; background:transparent; color:var(--ink);
+    font:inherit; font-size:16px; font-weight:500; cursor:pointer;
+  }
+  .tabs button + button{border-left:1px solid var(--ink)}
+  .tabs button[aria-selected="true"]{background:var(--ink); color:var(--bg)}
+  .tabs button:focus-visible{outline-offset:-5px; outline-color:currentColor}
+  [role="tabpanel"]{padding-top:6px}
+  [role="tabpanel"]:focus-visible{outline-offset:6px}
+
+  /* 折疊區 */
+  details{border-top:1px solid var(--line)}
+  details:last-of-type{border-bottom:1px solid var(--line)}
+  summary{
+    display:flex; justify-content:space-between; align-items:center; gap:12px;
+    min-height:52px; padding:10px 0; cursor:pointer; list-style:none; font-weight:600;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"＋"; color:var(--sub); font-weight:400; flex:none}
+  details[open] summary::after{content:"－"}
+  details .body{padding:0 0 14px}
+
+  footer{padding:22px 0 40px; color:var(--sub); font-size:14px; border-top:1px solid var(--line)}
+  footer p{margin:0}
+
+  @media (min-width:720px){
+    .top{padding-top:56px}
+    h1{font-size:28px}
+  }
+  @media print{
+    .toc,.actions,.check{display:none}
+    details > *{display:block}
+  }
+</style>
+<style>
+  .benefit{margin:0 0 12px; padding:14px 16px; background:var(--mustbg); border-left:4px solid var(--must); border-radius:0 6px 6px 0}
+  .benefit .k{margin:0; font-size:18px; font-weight:700}
+  .benefit .k b{color:var(--must)}
+  .benefit p{margin:4px 0 0; font-size:16px}
+  .benefit .btn{margin-top:10px}
+  ol.flow{margin:0 0 6px; padding:0; list-style:none; counter-reset:f}
+  ol.flow > li{position:relative; padding:6px 0 6px 40px; counter-increment:f; border-top:1px solid var(--line)}
+  ol.flow > li:first-child{border-top:0}
+  ol.flow > li::before{content:counter(f); position:absolute; left:0; top:8px; width:26px; height:26px; border-radius:50%; background:var(--ink); color:var(--bg); font-size:14px; font-weight:600; text-align:center; line-height:26px}
+  ol.flow small{display:block; color:var(--sub); font-size:15px}
+  .phase{margin:14px 0 4px; font-size:15px; font-weight:700; color:var(--sub)}
+  table.qa{width:100%; border-collapse:collapse; font-size:16px; margin:4px 0 10px}
+  table.qa th, table.qa td{text-align:left; vertical-align:top; padding:8px 6px 8px 0; border-top:1px solid var(--line)}
+  table.qa th{width:42%; font-weight:600}
+  .quote{margin:14px 0 4px; color:var(--sub); font-size:16px}
+  .card{margin:6px 0 10px; padding:12px 14px; border:1px solid var(--line); border-radius:6px; background:#FBF8F2}
+  .card h4{margin:0 0 4px}
+  .card ul{margin:0; padding-left:1.2em}
+  ul.mat{margin:0 0 6px; padding:0; list-style:none}
+  ul.mat li{border-top:1px solid var(--line)}
+  ul.mat li:first-child{border-top:0}
+  ul.mat a, ul.mat .nolink{display:flex; justify-content:space-between; align-items:center; gap:10px; min-height:48px; padding:8px 0; color:var(--ink); text-decoration:none}
+  ul.mat a .go{flex:none; font-size:15px; color:var(--must); font-weight:600}
+  ul.mat .nolink small{flex:none; font-size:14px; color:var(--must); font-weight:600; text-align:right}
+  table.price th, table.price td{font-size:15px; padding:8px 4px}
+  table.price thead th{color:var(--sub); font-weight:600; border-top:0}
+  table.price td{white-space:nowrap}
+  table.price th small{display:block; font-weight:400; color:var(--sub); font-size:13px; line-height:1.4}
+</style>
+</head>
+<body>
+
+<script>
+/* =====================================================================
+   設定區：課後資源的連結都在這裡改。
+   ・留空字串 "" 代表尚未提供，對應按鈕會自動隱藏（文字說明仍會顯示）。
+   ・連結請填完整網址（https:// 開頭）。
+   ===================================================================== */
+const CONFIG = {
+  updatedAt: "",           // 頁尾最後更新日期，例如 "2026/11/20"
+  shopUrl: "https://reurl.cc/bdN8Mr",   // RVEA 選物（學員 9 折）
+  onlineCourseUrl: "",     // RVEA 線上課程
+  brandApplyUrl: "",       // 品牌合作考核報名
+  sizeCardUrl: "",         // 量尺寸圖卡（圖檔）
+  careCardUrl: "",         // 配戴保養卡（可列印）
+  afterSalesUrl: "",       // 售後底線參考：DUMO 官網購買須知
+
+  // 材料購買連結：name 品名，url 連結（沒有連結就留 ""），note 補充說明
+  materials: [
+    { group: "基礎工具", items: [
+      { name: "YLin 海綿拋、本甲搓", url: "https://e.tb.cn/h.iurR6vfVgtE3Jh6?tk=3y9F5k6tklS" },
+      { name: "Spacemix 大方圓 Baby#15", url: "https://www.spacemix.store/products/spacemix-new%E5%AF%B6%E8%B2%9D%E7%AD%86%E7%B3%BB%E5%88%97baby15%E5%8A%A0%E5%AF%AC%E7%89%88%E6%A5%B5%E8%96%84%E5%96%AE%E8%89%B2%E7%AD%86" },
+      { name: "中橢圓、短橢圓甲片", url: "https://s.shopee.tw/30kP3Mw7IY" },
+      { name: "模土成品分裝盒", url: "https://shopee.tw/product/1302366039/28557039248?credential_token=3fbCuxANX4ueZBUfNKQg5PJRepTSXgtwGahpcThB2VC8o&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTElQAAAAyj9V-0C7BHVBKkJXcRrsAnYLAPvzPU6so9gstTTaUp_UgnSn04ie3O9WY-k5HCPxrd4S0fJTtL3qbBNotcuj1n3K35qfCd73TLNjaEEX0-oHSiDr2y6WUdD_QssyKV_lAYxKd04AZrLlQnthOOOZxWcS6zN3smLPIiG9YLZAzxQZoHCq_9LGLi6c4bJJoiStei&mmp_pid=an_16343890011&uls_trackid=57a54gg800el&utm_campaign=id_aBB3UJ8LeT&utm_content=----&utm_medium=affiliates&utm_source=an_16343890011&utm_term=fygoxoo8xmgb" },
+      { name: "末町 C7、C9", url: "https://s.shopee.tw/60O0JBwu2j" }
+    ]},
+    { group: "配戴卸除工具", items: [
+      { name: "海綿搓", url: "https://qr.1688.com/s/xAGXXAh0" },
+      { name: "本甲搓", url: "https://qr.1688.com/s/LaONOlcn" },
+      { name: "水晶棒", url: "https://qr.1688.com/s/o90YhDDC" },
+      { name: "果凍膠", url: "", note: "請直接私訊 RVEA 官方 LINE" }
+    ]}
+  ],
+
+  // RVEA 選物（學員 9 折）包含的品項；連結共用上面的 shopUrl
+  shopItems: ["甲托", "甲托膠", "模土", "模土標記印章"],
+
+  // 甲片數量價格（每片，新台幣）
+  priceTiers: [
+    { tier: "200 片以下", desc: "適合想先少量測試、試試看的穿戴甲設計師", p1: "$10", p2: "$14", p3: "$16" },
+    { tier: "入門合作級｜200 片", desc: "適合剛開始接觸穿戴甲之美甲師、小型工作室", p1: "$9", p2: "$13", p3: "$15" },
+    { tier: "工作室級｜500 片", desc: "適合已有固定消耗量之工作室", p1: "$8", p2: "$12", p3: "$14" },
+    { tier: "穩定合作級｜1000 片", desc: "適合穩定接單、固定補貨之合作夥伴", p1: "$7", p2: "$11", p3: "$13" },
+    { tier: "長期合作級｜2000 片", desc: "適合長期穩定大量合作之工作室／品牌", p1: "$6.5", p2: "$10.5", p3: "$12.5" }
+  ]
+};
+</script>
+
+<header class="wrap top">
+  <p class="brand">RVEA</p>
+  <h1>穿戴甲進階班｜課後資源</h1>
+  <p class="lead">結業後練習、接單時會用到的資料，都整理在這裡。需要時隨時回來查。</p>
+</header>
+
+<nav class="toc" aria-label="頁內導覽">
+  <ul>
+    <li><a href="#benefits">1 學員福利</a></li>
+    <li><a href="#materials">2 材料</a></li>
+    <li><a href="#toolkit">3 接單工具</a></li>
+    <li><a href="#review">4 重點複習</a></li>
+  </ul>
+</nav>
+
+<main class="wrap">
+
+  <!-- 1. 學員福利 -->
+  <section id="benefits" aria-labelledby="h-benefits">
+    <h2 id="h-benefits"><span class="no">1</span>學員福利</h2>
+
+    <div class="benefit">
+      <p class="k">RVEA 選物｜全品項 <b>9 折</b>，期限一年</p>
+      <p>老師開業三年來長期使用、反覆驗證後留下的穩定材料組合，練習和接單時更容易上手，也少一點自己摸索的成本。</p>
+      <div id="shop-btn"></div>
+    </div>
+
+    <div class="benefit">
+      <p class="k">RVEA 線上課程｜<b>9 折</b>，結業後一年內</p>
+      <p>實體課後，可以再透過線上課程補強接單、定價、品牌經營與技術延伸。</p>
+      <div id="course-btn"></div>
+    </div>
+
+    <div class="benefit">
+      <p class="k">課後提問支持</p>
+      <p>課後可以持續針對課程內容提問與修正，讓技術穩定用在實際操作中。</p>
+    </div>
+
+    <details>
+      <summary>品牌合作計畫（點開查看）</summary>
+      <div class="body">
+        <p>完成進階班後，可以報名<strong>品牌合作考核</strong>。通過考核的人，有機會加入品牌合作名單、承接訂單。名額有限，非人人入選。</p>
+        <h4>合作方式</h4>
+        <ol class="hwlist">
+          <li>品牌在合作群組公告訂單（訂單編號、款式、所需材料）</li>
+          <li>合作夥伴自由認領並完成製作</li>
+          <li>寄回品牌工作室</li>
+          <li>由品牌統一品檢與出貨</li>
+        </ol>
+        <h4>合作報酬</h4>
+        <ul class="plain">
+          <li>製作費為訂單售價的一定比例。</li>
+          <li>成品經品牌驗收通過後才計算。</li>
+          <li>長期品質穩定者，報酬有調漲空間。</li>
+          <li>完整費率與細節，會在正式合作前說明。</li>
+        </ul>
+        <h4>合作精神</h4>
+        <ul class="plain">
+          <li>所有訂單都須通過統一品檢標準。</li>
+          <li>自由承接，非強制接單。</li>
+          <li>非僱傭關係，不保證固定單量。</li>
+          <li>重視穩定與專業態度。品牌期待的是長期穩定的合作夥伴。</li>
+        </ul>
+        <div id="brand-btn"></div>
+      </div>
+    </details>
+  </section>
+
+  <!-- 2. 材料購買連結 -->
+  <section id="materials" aria-labelledby="h-materials">
+    <h2 id="h-materials"><span class="no">2</span>材料購買連結</h2>
+    <p class="note">以下僅供參考。</p>
+    <div id="mat-list"></div>
+    <h4>RVEA 選物｜學員享專屬 9 折優惠價</h4>
+    <p id="shop-items"></p>
+    <div id="shop-btn2"></div>
+    <details>
+      <summary>甲片數量價格（點開查看）</summary>
+      <div class="body">
+        <p class="note">每片價格，依購買數量計算。</p>
+        <table class="qa price" id="price-table"></table>
+      </div>
+    </details>
+  </section>
+
+  <!-- 3. 接單工具包 -->
+  <section id="toolkit" aria-labelledby="h-toolkit">
+    <h2 id="h-toolkit"><span class="no">3</span>接單工具包</h2>
+    <p class="note">三份工具，下課後就能直接用在自己的接單流程。</p>
+
+    <details>
+      <summary>量尺寸圖卡｜客人下單前傳給她</summary>
+      <div class="body">
+        <div class="card">
+          <h4>量尺寸前，先看這裡</h4>
+          <ul>
+            <li>用透明軟尺，或把指甲貼在紙上，兩側做記號再量。</li>
+            <li>量指甲最寬的地方。</li>
+            <li>兩手 10 指都要量，記下每一指的數字。</li>
+            <li>不要用捲尺，捲尺有厚度會量不準。</li>
+            <li>量完拍照傳給我，一起確認。有任何不確定，直接問我就好。</li>
+          </ul>
+        </div>
+        <div id="size-btn"></div>
+      </div>
+    </details>
+
+    <details>
+      <summary>配戴保養卡｜印出來放進包裹</summary>
+      <div class="body">
+        <div class="card">
+          <h4>配戴方式</h4>
+          <ul>
+            <li>剪短指甲，推開甘皮。</li>
+            <li>拋磨整甲，指緣邊角也要磨到。</li>
+            <li>酒精棉片清潔甲面。</li>
+            <li>挑選能完全包覆甲面的果凍膠，指緣留一點縫隙。</li>
+            <li>甲片 45 度抵住果凍膠，慢慢往指緣推，再用力按壓。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>保養</h4>
+          <ul>
+            <li>避免碰撞、用指尖摳東西。</li>
+            <li>避免接觸酒精及化學物質。</li>
+            <li>進水後請卸除，換新的果凍膠。</li>
+            <li>卸除後用濕紙巾輕擦，收好可再戴。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>卸除</h4>
+          <ul>
+            <li>水晶棒從縫隙來回滑動。</li>
+            <li>溫熱水浸泡 3–5 分鐘。</li>
+            <li>繼續滑動到甲片脫落。</li>
+          </ul>
+        </div>
+        <div id="care-btn"></div>
+      </div>
+    </details>
+
+    <details>
+      <summary>售後底線參考</summary>
+      <div class="body">
+        <p>以 DUMO 官網「購買須知」為例，底線要在下單前就寫清楚，客人先知道，妳也安心。</p>
+        <ol class="hwlist">
+          <li>訂單成立就開始製作，無法取消或更改。</li>
+          <li>手工特性與色差：暈染手繪差異、螢幕色差屬正常，可先確認實際色卡。</li>
+          <li>尺寸誤差：手工測量，1–2 mm 的差異屬正常範圍。</li>
+          <li>售後期限：寫清楚從哪一天起算、幾天內聯繫。</li>
+          <li>開箱錄影：從未拆封狀態，錄到商品完整取出。</li>
+        </ol>
+        <p class="note">遇到售後問題：先把自己做好 → 先問清楚情況 → 依實際情況處理 → 守住底線，盡量幫忙。</p>
+        <div id="aftersales-btn"></div>
+      </div>
+    </details>
+  </section>
+
+  <!-- 4. 重點複習 -->
+  <section id="review" aria-labelledby="h-review">
+    <h2 id="h-review"><span class="no">4</span>課程重點複習</h2>
+    <p class="note">練習時拿出來對照。完整內容以課堂講義為準。</p>
+
+    <details open>
+      <summary>穿戴甲製作 SOP 流程</summary>
+      <div class="body">
+        <p class="phase">前置處理｜決定服貼度與穩定度</p>
+        <ol class="flow">
+          <li>收到客人模土</li>
+          <li>翻模客人的手指模型</li>
+          <li>挑選甲片<small>先看 AB 點</small></li>
+          <li>甲片前置處理<small>弧度調整／指緣形狀調整／長度、甲型調整／打磨甲片</small></li>
+        </ol>
+        <p class="phase">製作細節｜決定整體質感與精緻度</p>
+        <ol class="flow" style="counter-reset:f 4">
+          <li>製作款式</li>
+          <li>磨除前緣毛邊和毛刺</li>
+          <li>檢查精緻穿戴甲要素<small>五項基本要素＋觸感、背面、視覺比例</small></li>
+        </ol>
+        <p class="quote">少了任何一步，客人戴上去的那一刻，都感覺得到。</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>出貨前檢查：精緻穿戴甲要素</summary>
+      <div class="body">
+        <ul class="plain">
+          <li><strong>甲型一致性</strong>：每指甲型對稱、流暢、協調。</li>
+          <li><strong>指緣輕薄度</strong>：避免厚重或堆膠。</li>
+          <li><strong>燈線流暢明確</strong>（非立體造型設計）。</li>
+          <li><strong>膠體分布均勻</strong>：左右兩側不堆膠（特定造型除外）。</li>
+          <li><strong>指尖沒有階梯</strong>：打磨消除階梯感。</li>
+          <li><strong>觸感滑順</strong>：摸起來沒有尖銳處，梯形與方形特別注意。</li>
+          <li><strong>背面整潔</strong>：背面與邊緣平滑，沒有殘膠或粉塵。</li>
+          <li><strong>視覺比例</strong>：避免像扇形，或超出甲床太多而顯得短、胖、寬。</li>
+        </ul>
+      </div>
+    </details>
+
+
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>RVEA 穿戴甲進階班<span id="updated"></span>・<a href="./">回到學員指南</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var C = CONFIG || {};
+  function has(v){ return typeof v === "string" && v.trim() !== ""; }
+  function okUrl(u){ return has(u) && /^https:\/\//i.test(u.trim()); }
+  function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+  function put(id, url, label, primary){
+    if (!okUrl(url)) return;
+    document.getElementById(id).innerHTML = '<div class="actions single"><a class="btn' + (primary ? ' primary' : '') + '" href="' + esc(url.trim()) + '" target="_blank" rel="noopener noreferrer">' + esc(label) + '</a></div>';
+  }
+  put("shop-btn", C.shopUrl, "前往 RVEA 選物", true);
+  put("course-btn", C.onlineCourseUrl, "查看 RVEA 線上課程", true);
+  put("brand-btn", C.brandApplyUrl, "報名品牌合作考核");
+  put("size-btn", C.sizeCardUrl, "下載量尺寸圖卡");
+  put("care-btn", C.careCardUrl, "下載配戴保養卡");
+  put("aftersales-btn", C.afterSalesUrl, "查看 DUMO 購買須知");
+    put("shop-btn2", C.shopUrl, "前往 RVEA 選物（學員 9 折）", true);
+  document.getElementById("shop-items").textContent = (C.shopItems || []).filter(has).join("、");
+  document.getElementById("mat-list").innerHTML = (C.materials || []).map(function(g){
+    return '<h4>' + esc(g.group) + '</h4><ul class="mat">' + (g.items || []).map(function(it){
+      if (okUrl(it.url)) return '<li><a href="' + esc(it.url.trim()) + '" target="_blank" rel="noopener noreferrer"><span>' + esc(it.name) + '</span><span class="go">前往購買 ↗</span></a></li>';
+      return '<li><span class="nolink"><span>' + esc(it.name) + '</span>' + (has(it.note) ? '<small>' + esc(it.note) + '</small>' : '') + '</span></li>';
+    }).join("") + '</ul>';
+  }).join("");
+  var tiers = C.priceTiers || [];
+  document.getElementById("price-table").innerHTML = tiers.length ? '<thead><tr><th>數量</th><td><b>1.0 PLUS</b></td><td><b>2.0</b></td><td><b>2.0 PLUS</b></td></tr></thead><tbody>' +
+    tiers.map(function(t){ return '<tr><th>' + esc(t.tier) + (has(t.desc) ? '<small>' + esc(t.desc) + '</small>' : '') + '</th><td>' + esc(t.p1) + '</td><td>' + esc(t.p2) + '</td><td>' + esc(t.p3) + '</td></tr>'; }).join("") + '</tbody>' : '';
+  if (has(C.updatedAt)) document.getElementById("updated").textContent = "・最後更新 " + C.updatedAt;
+})();
+</script>
+</body>
+</html>
